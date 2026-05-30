@@ -1,11 +1,10 @@
 # MaquinaCaf-P2
-# Avaliação P2 - Linguagem de Programação - Prof. Bruno Zolotareff
-Avaliação P2 - Linguagem de Programação - Prof. Bruno Zolotareff
+## Avaliação P2 - Linguagem de Programação - Prof. Bruno Zolotareff
 
 Nomes: Pedro Henrique Oliveira Dias /
 Davy Zanini
 
-Máquina de Café com POO
+## Máquina de Café com POO
 Descrição do Projeto
 
 Este projeto consiste no desenvolvimento de uma Máquina de Café utilizando a linguagem Java e os conceitos de Programação Orientada a Objetos (POO). A aplicação simula uma máquina de café com 6 sabores diferentes, permitindo ao usuário acessar um menu e selecionar a bebida desejada.
@@ -13,13 +12,13 @@ Este projeto consiste no desenvolvimento de uma Máquina de Café utilizando a l
 Para o desenvolvimento foram utilizadas uma classe abstrata chamada Drink, uma classe concreta chamada Cafe e uma classe principal responsável pela execução do sistema.
 
 Aplicação dos Conceitos de POO
-Encapsulamento
+## Encapsulamento
 
 O encapsulamento foi utilizado para proteger os dados das classes. Os atributos foram declarados como privados (private), permitindo que sejam acessados e modificados apenas por meio de métodos específicos.
 
 Dessa forma, os dados permanecem protegidos e o sistema se torna mais seguro e organizado.
 
-Herança
+## Herança
 
 A herança foi aplicada através da classe abstrata Drink, que contém características comuns às bebidas.
 
