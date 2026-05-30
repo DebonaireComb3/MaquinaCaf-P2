@@ -1,5 +1,5 @@
 # MaquinaCaf-P2
-## Avaliação P2 - Linguagem de Programação - Prof. Bruno Zolotareff
+# Avaliação P2 - Linguagem de Programação - Prof. Bruno Zolotareff
 
 Nomes: Pedro Henrique Oliveira Dias /
 Davy Zanini
